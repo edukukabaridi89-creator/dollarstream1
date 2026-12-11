@@ -5,7 +5,7 @@
 // for the social links, set the variable to `none` to hide that icon. See DEPLOY.md for the full list.
 const env = (v: unknown, fallback: string) => (typeof v === 'string' && v.trim() ? v.trim() : fallback);
 const link = (v: unknown, fallback: string) => (typeof v === 'string' && v.trim().toLowerCase() === 'none' ? '' : env(v, fallback));
-export const APP_NAME = env(process.env.NEXT_PUBLIC_DERIV_APP_NAME, 'Binary Tip'); // splash screen name + browser tab title
+export const APP_NAME = env(process.env.NEXT_PUBLIC_DERIV_APP_NAME, 'Jinks Trades'); // splash screen name + browser tab title
 export const TAGLINE = env(process.env.NEXT_PUBLIC_TAGLINE, 'Cash In On Every Tick.'); // line under the name on the splash screen
 
 /** Green typed greeting shown right after the splash. Set NEXT_PUBLIC_WELCOME_MESSAGE to change it, or to `none` to turn it off. */
@@ -28,7 +28,7 @@ export const DEMO_LIMIT_EXEMPT = String(process.env.NEXT_PUBLIC_DEMO_LIMIT_EXEMP
 
 /** Theme colours (any CSS colour). */
 export const THEME = {
-    primary: env(process.env.NEXT_PUBLIC_THEME_PRIMARY, '#12a66a'), // main brand colour: buttons, active tab, NEW badge. Leave '' to use colors.primary from brand.config.json
+    primary: env(process.env.NEXT_PUBLIC_THEME_PRIMARY, '#823131f4'), // main brand colour: buttons, active tab, NEW badge. Leave '' to use colors.primary from brand.config.json
     up: env(process.env.NEXT_PUBLIC_THEME_UP, '#4bb4b3'), // buy / rise / even buttons
     down: env(process.env.NEXT_PUBLIC_THEME_DOWN, '#ec3f3f'), // sell / fall / odd buttons
     glowA: env(process.env.NEXT_PUBLIC_THEME_GLOW_A, '#6ee7b7'), // splash screen: glow colour 1 (title, particles)
@@ -36,7 +36,7 @@ export const THEME = {
     lightning: env(process.env.NEXT_PUBLIC_THEME_LIGHTNING, '#fff3c4'), // splash screen: lightning
     splashFrom: '#06402b', // splash screen background: centre
     splashTo: '#050914', // splash screen background: edge
-    tab: env(process.env.NEXT_PUBLIC_THEME_TAB, '#12a66a'), // page tabs (Free Bots, Manual Trader...): the oval colour. Active tab is solid, others are a soft tint of it
+    tab: env(process.env.NEXT_PUBLIC_THEME_TAB, '#811d1d'), // page tabs (Free Bots, Manual Trader...): the oval colour. Active tab is solid, others are a soft tint of it
     tabText: env(process.env.NEXT_PUBLIC_THEME_TAB_TEXT, '#ffffff'), // text on the active tab
 };
 
